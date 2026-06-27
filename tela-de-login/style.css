@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    margin: 0px;
+    padding: 0px;
+}
+
+#container {
+    position: relative;
+    height: 100vh;
+
+    background:
+    radial-gradient(circle at 50% 15%, rgba(255, 50, 80, 0.45), transparent 35%),
+
+    radial-gradient(circle at 90% 90%, rgba(120, 170, 255, 0.45), transparent 35%),
+
+    radial-gradient(circle at 10% 100%, rgba(255,255,255,0.15), transparent 30%),
+    
+    linear-gradient(135deg, #251538, #1b1230, #5c506f);
+    
+}
+
+#box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 15px;
+    border-radius: 50px;
+    min-width: 320px;
+    max-width: 600px;
+    min-height: 400px;
+    max-height: 500px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.185);
+    text-align: center;
+}
+
+input {
+    border: none;
+    outline: none;
+}
+
+#container2 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+#box2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#input-user{
+    border-bottom: 1px solid white;
+    margin: 10px;
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+}
+
+#input-password {
+    border-bottom: 1px solid white;
+    margin: 10px;
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+}
+
+#button-login {
+    font-size: 1em;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+    padding: 10px; 
+    border-radius: 15px;
+    width: 100%;
+    border: none;
+    color: white;
+    background-image: linear-gradient(to right, rgb(73, 3, 41), rgb(71, 27, 96), rgb(100, 119, 216));
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.322);
+    transition: 0.2s ease;
+}
+
+#button-login:hover {
+    transform: scale(1.04);
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.527);
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.37);
+}
